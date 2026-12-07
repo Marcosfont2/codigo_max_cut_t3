@@ -6,7 +6,7 @@ Metaheurística em `meta.cpp` + `recozimento.hpp` (usa `grafo.hpp` e `heuristica
 Com a mesma semente e o mesmo número de varreduras, o resultado (valores de corte) é idêntico em qualquer máquina; só os tempos mudam.
 
 ```
-g++ -std=c++17 -O2 -o meta meta.cpps
+g++ -std=c++17 -O2 -o meta meta.cpp
 ./meta                                              # menu para escolher a instância
 ./meta instancias_longas/11_G32                     # 10 execuções, parâmetros adotados (T0=0.7, Tf=0.15, 20000 varreduras)
 ./meta <instancia> [saida] [--execucoes R] [--varreduras S] [--t0 X] [--tf Y] [--semente K] [--csv arq] [--ref V]
